@@ -1,4 +1,11 @@
 ### Query
+* **INNER JOIN**  
+The results of INNER JOIN returns the matched value of left table and right table. With INNER JOIN we look for matches in the right table corresponding to all entries in the key field in the left table.   
+```SQL
+FROM left
+INNER JOIN right
+ON left.name = right.name;
+```
 * **LEFT JOIN**  
 The LEFT JOIN keyword returns **all** records from the **left** table (table1), and the **matched** records from the **right** table (table2). The result is NULL from the right side, if there is no match.
 * **LIMIT**   
