@@ -1,4 +1,5 @@
 ### Query
+* **UPPER**,**LOWER**
 * **INNER JOIN**  
 The results of INNER JOIN returns the matched value of left table and right table. With INNER JOIN we look for matches in the right table corresponding to all entries in the key field in the left table.   
 ```SQL
