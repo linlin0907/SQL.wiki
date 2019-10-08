@@ -23,6 +23,7 @@ FROM left
 INNER JOIN right
 ON left.name = right.name;
 ```
+INNER JOIN could be used for achieve SELF JOIN. compare by the tabled itself.
 * **FULL JOIN**   
 Return all rows when there's a match in either left or right. The overlap won't be duplicate.   
 * **LEFT JOIN**  
