@@ -26,7 +26,8 @@ ON left.name = right.name;
 * **FULL JOIN**   
 Return all rows when there's a match in either left or right. The overlap won't be duplicate.   
 * **LEFT JOIN**  
-The LEFT JOIN keyword returns **all** records from the **left** table (table1), and the **matched** records from the **right** table (table2). The result is NULL from the right side, if there is no match.
+The LEFT JOIN keyword returns **all** records from the **left** table (table1), and the **matched** records from the **right** table (table2). The result is NULL from the right side, if there is no match.   
+A LEFT JOIN B keep all A.
 
 * **LIMIT**   
 Specifies the number of records to return in the result set.
@@ -47,6 +48,38 @@ SELECT * FROM Orders LIMIT 15, 10
 
 * **CASE**   
 CASE is SQL version of If this then that. Contains WHEN,THEN, ELSE statements, and finished with END.
+```SQL
+SELECT
+CASE WHEN THEN
+WHEN THEN
+ELSE  END AS  
+```   
+```SQL
+SELECT 
+	season,
+    date,
+	home_goal,
+	away_goal
+FROM matches_italy
+WHERE 
+-- Exclude games not won by Bologna
+	CASE WHEN hometeam_id = 9857 AND home_goal > away_goal THEN 'Bologna Win'
+		WHEN awayteam_id = 9857 AND away_goal < home_goal THEN 'Bologna Win' 
+		END IS NOT NULL;
+```
+* **INTO**   
+Using for creating table.   
+```SQL
+SELECT name, continent, code, surface_area,
+    CASE WHEN surface_area > 2000000
+            THEN 'large'
+       WHEN surface_area > 350000
+            THEN 'medium'
+       ELSE 'small' END
+       AS geosize_group
+INTO countries_plus
+FROM countries;
+```
 ### Database
 * **Primary Key**  
 The PRIMARY KEY constraint **uniquely identifies** each record in a table. Primary keys must contain UNIQUE values, and **cannot contain NULL** values. A table can have only ONE primary key; and in the table, this primary key can consist of single or multiple columns (fields).   
