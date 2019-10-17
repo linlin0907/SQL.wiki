@@ -87,6 +87,13 @@ Common Table Expressions. Declare a table first using WITH.
 WITH s AS(
   SELECT col1,col2
   FROM table)
+```   
+If there are multiple subqueries. You can just list them.   
+```SQL
+WITH s1 AS(
+   ... ),
+s2 AS(
+   ... ),
 ```
 
 ### Database
