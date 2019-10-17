@@ -88,12 +88,12 @@ WITH s AS(
   SELECT col1,col2
   FROM table)
 ```   
-If there are multiple subqueries. You can just list them.   
+If there are multiple subqueries. You can just list them. With comma between each CTE, and no comma after last one.   
 ```SQL
 WITH s1 AS(
    ... ),
 s2 AS(
-   ... ),
+   ... )
 ```
 
 ### Database
