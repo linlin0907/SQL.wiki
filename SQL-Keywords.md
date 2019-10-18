@@ -99,7 +99,10 @@ Pros of CTEs:
 * CTE executed once and then stored in memory. Improves query performance.  
 * Improve organization of queries.   
 * Referencing other CTEs.   
-* Referencing itself(SELF JOIN)    
+* Referencing itself(SELF JOIN)   
+* **WINDOW FUNCTION**   
+* Window function processed after every part of query except order by.   
+  * Uses information in the result set rather than the database directly.   
 ### Database
 * **Primary Key**  
 The PRIMARY KEY constraint **uniquely identifies** each record in a table. Primary keys must contain UNIQUE values, and **cannot contain NULL** values. A table can have only ONE primary key; and in the table, this primary key can consist of single or multiple columns (fields).   
