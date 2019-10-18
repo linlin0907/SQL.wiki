@@ -100,6 +100,7 @@ Pros of CTEs:
 * Improve organization of queries.   
 * Referencing other CTEs.   
 * Referencing itself(SELF JOIN)   
+  
 * **WINDOW FUNCTION**   
 * Window function processed after every part of query except order by.   
   * Uses information in the result set rather than the database directly.   
